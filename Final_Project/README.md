@@ -23,8 +23,8 @@ for the worked example notebook and API reference.
 
 Requires Python 3.13 or later.
 
-With uv installed, run the following from the Final_Project directory
-containing pyproject.toml:
+With uv installed, run the following from the project directory containing
+`pyproject.toml`:
 
 ```bash
 uv sync
